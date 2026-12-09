@@ -10,3 +10,5 @@ My learning portfolio for the VLSI Chapter.
 
 ## Tasks
 - Task 01: Git and GitHub setup
+- Practised Git commands in Ubuntu
+
